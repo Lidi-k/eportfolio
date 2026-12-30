@@ -225,7 +225,9 @@ const selProjects=[
   {idx:'01',category:'assessment',title:'HIV Community Needs Assessment',org:'Gwinnett, Newton & Rockdale Counties',desc:'A community-focused assessment combining public surveillance data, local context, and prevention and linkage resources.',tags:['Surveillance','Needs assessment','Health equity'],color:'#DBEAFE',shape:'',id:'ape1',image:'assets/projects/community-hiv-needs-assessment-preview.png',alt:'Community Needs Assessment portfolio cover',fit:'contain'},
   {idx:'02',category:'evaluation',title:'Program Evaluation Plan',org:'H.Y.P.E. to Empower',desc:'A CDC-informed plan including a logic model, evaluation questions, indicators, and culturally responsive tools.',tags:['Logic model','Evaluation','Measurement'],color:'#EDE9FE',shape:'',id:'ape2',image:'assets/projects/program-evaluation-plan-preview.png',alt:'Program Evaluation Plan portfolio cover',fit:'contain'},
   {idx:'03',category:'implementation',title:'Impact Story Process Improvement',org:'American Cancer Society',desc:'A case study focused on impact-story intake, data quality, and qualitative evidence organization.',tags:['Implementation science','Data quality','Power BI'],color:'#D1FAE5',shape:'',id:'acs1',image:'assets/projects/impact-story-process-improvement-preview.png',alt:'Impact Story Process Improvement portfolio cover',fit:'contain'},
-  {idx:'04',category:'implementation',title:'Community Outreach Implementation Toolkit',org:'H.Y.P.E. to Empower',desc:'A reusable toolkit for partner onboarding, event preparation, documentation, and follow-up.',tags:['Partner engagement','Process design','Toolkit'],color:'#FEF3C7',shape:'',id:'hype1',image:'assets/projects/community-outreach-toolkit-preview.png',alt:'Community Outreach Implementation Toolkit preview',fit:'contain'}
+  {idx:'04',category:'implementation',title:'Community Outreach Implementation Toolkit',org:'H.Y.P.E. to Empower',desc:'A reusable toolkit for partner onboarding, event preparation, documentation, and follow-up.',tags:['Partner engagement','Process design','Toolkit'],color:'#FEF3C7',shape:'',id:'hype1',image:'assets/projects/community-outreach-toolkit-preview.png',alt:'Community Outreach Implementation Toolkit preview',fit:'contain'},
+  {idx:'05',category:'safety',title:'Winter Slip Investigation & Prevention',org:'Occupational health · Investigation to protocol',desc:'A simulated winter slip incident traced to its root cause, then turned into a weather-triggered hazard surveillance protocol.',tags:['Root cause analysis','Hazard surveillance','Injury prevention'],color:'#E0F2FE',shape:'',id:'whs1',image:'assets/projects/winter-slip-prevention-preview.png',alt:'Winter Slip Investigation and Prevention portfolio cover',fit:'contain'},
+  {idx:'06',category:'safety',title:'Safety Training Compliance Framework',org:'Occupational health · Evaluation design',desc:'A logic model and indicator set linking required safety training to behavior change and injury reduction.',tags:['Logic model','Indicator design','Performance monitoring'],color:'#FEE2E2',shape:'',id:'whs2',image:'assets/projects/safety-training-compliance-framework-preview.png',alt:'Safety Training Compliance Framework portfolio cover',fit:'contain'}
 ];
 
 const grid=document.getElementById('projGrid');
@@ -280,6 +282,11 @@ const labData={
     {name:'Infant Mortality Dashboard — Georgia',type:'Dashboard',status:'concept',id:'inf1'},
     {name:'Data Story — Born Into Disparity',type:'Data story',status:'concept',id:'inf2'},
     {name:'Infographic — The First 28 Days',type:'Infographic',status:'concept',id:'inf3'}
+  ],
+  'Occupational health':[
+    {name:'Warehouse Injury Surveillance',type:'Data story',status:'active',id:'occ1'},
+    {name:'Heat &amp; Cold Stress Among Warehouse Workers',type:'Policy brief',status:'active',id:'occ2'},
+    {name:'Near Misses as Sentinel Events',type:'Concept paper',status:'active',id:'occ3'}
   ]
 };
 
@@ -324,24 +331,54 @@ function toggleRoadmap(el, col){
 }
 
 const P={
+whs1:{badge:'Occupational health · Investigation & prevention',bc:'#E0F2FE',bt:'#075985',title:'Winter Slip Investigation & Prevention — From Root Cause to Protocol',status:'Completed',sc:'pbadge-active',tl:'December 2026',document:'assets/projects/winter-slip-investigation-prevention.pdf',
+  ov:'A two-part occupational health project built around a simulated winter slip-and-fall. Part A investigates the incident to find its system-level root cause. Part B turns that finding into a weather-triggered surveillance protocol that prevents the same hazard on every shift.',
+  me:'Reconstructed an incident timeline, applied a fishbone diagram and 5 Whys, and ranked corrective actions with the hierarchy of controls. Designed activation triggers, an inspection checklist, a likelihood-by-severity risk matrix, a response flowchart with fix-by times, a cold stress action guide, and leading and lagging verification measures.',
+  sr:['OSHA Walking-Working Surfaces (29 CFR 1910 Subpart D)','OSHA Cold Stress Guide','NIOSH cold stress and slip prevention guidance','ANSI/ASSP Z10 & ISO 45001 principles','National Weather Service wind chill data'],
+  sk:['Root cause analysis','Incident investigation','Hierarchy of controls','Hazard surveillance','Risk assessment','Protocol and checklist design'],
+  fi:'Showed that the root cause was a reactive, day-shift-only winter plan rather than individual behavior, and delivered a ready-to-use protocol with weather triggers, a seven-area checklist, a 5×5 risk matrix, a response flowchart and 90-day verification measures.'},
+whs2:{badge:'Occupational health · Evaluation design',bc:'#FEE2E2',bt:'#991B1B',title:'Safety Training Compliance Framework',status:'Completed',sc:'pbadge-active',tl:'December 2026',document:'assets/projects/safety-training-compliance-framework.pdf',
+  ov:'An evaluation framework for a required workplace safety training program, applying the same CDC-informed approach I used in community HIV program evaluation to the occupational health setting.',
+  me:'Developed a logic model connecting inputs and training activities to completion, knowledge, safe-work behavior, and injury outcomes. Defined process and outcome indicators, leading and lagging measures, data sources, and a weekly monitoring and reporting cadence.',
+  sr:['CDC Program Evaluation Framework','OSHA Training Requirements guidance','NIOSH Total Worker Health framework','Mock tracking data'],
+  sk:['Logic model development','Indicator design','Performance monitoring','Leading vs. lagging indicators','Stakeholder reporting'],
+  fi:'Delivered a complete evaluation framework with a logic model, evaluation questions, a seven-indicator matrix of leading and lagging measures, and a sample weekly monitoring dashboard built on illustrative data.'},
+occ1:{badge:'Occupational health · Dashboard',bc:'#FFEDD5',bt:'#9A3412',title:'Warehouse Injury Surveillance — Data Story',status:'Completed',sc:'pbadge-active',tl:'December 2026',document:'assets/projects/warehouse-injury-surveillance.pdf',
+  ov:'An interactive Power BI dashboard visualizing nonfatal occupational injury and illness trends in the warehousing and storage industry, including injury type, body part, event, and days-away-from-work patterns.',
+  me:'Public BLS SOII data for warehousing and storage (NAICS 493) and all private industry, 2015–2025. Compared total recordable and DART rates, calculated the rate gap over time, and visualized trends and severity. Next phase: an interactive Power BI version.',
+  sr:['BLS SOII','OSHA Injury Tracking Application data','NAICS 493 industry data','Power BI'],
+  sk:['Injury surveillance','Power BI','Occupational epidemiology','Data visualization','Public data analysis'],
+  fi:'Found that warehousing has carried about twice the private-industry injury rate every year since 2015 (4.5 vs. 2.3 per 100 workers in 2025), with roughly 87% of cases serious enough to cause days away, restriction or transfer.'},
+occ2:{badge:'Occupational health · Policy brief',bc:'#FFEDD5',bt:'#9A3412',title:'Heat &amp; Cold Stress Among Warehouse Workers',status:'Completed',sc:'pbadge-active',tl:'December 2026',document:'assets/projects/heat-cold-stress-policy-brief.pdf',
+  ov:'A 4–6 page policy brief examining temperature-related health risks for warehouse and logistics workers, current federal and state protections, and practical prevention strategies.',
+  me:'Evidence from peer-reviewed literature, NIOSH criteria documents, OSHA guidance and proposed heat standard materials, and public climate data. Includes 3–5 concrete recommendations for employers and policymakers.',
+  sr:['NIOSH Heat & Cold Stress criteria','OSHA heat illness prevention materials','NOAA climate data','PubMed'],
+  sk:['Policy brief writing','Evidence synthesis','Occupational health policy','Climate and health'],
+  fi:'Summarized heat-related worker deaths (18–61 a year, 2011–2024), mapped the current federal and state policy landscape, and recommended seven actions, led by a temperature-triggered prevention plan employers can adopt without waiting for a federal rule.'},
+occ3:{badge:'Occupational health · Concept paper',bc:'#FFEDD5',bt:'#9A3412',title:'Near Misses as Sentinel Events',status:'Completed',sc:'pbadge-active',tl:'December 2026',document:'assets/projects/near-misses-sentinel-events.pdf',
+  ov:'A concept paper that applies public health surveillance thinking to workplace safety, treating near-miss reports the way public health treats sentinel events: early signals that a system needs attention before harm occurs.',
+  me:'Compares sentinel event surveillance principles with near-miss reporting practices, reviews barriers to reporting, and proposes a simple framework for collecting, classifying, and acting on near-miss data.',
+  sr:['CDC surveillance system evaluation guidelines','NIOSH SENSOR program literature','National Safety Council near-miss guidance','PubMed'],
+  sk:['Surveillance design','Systems thinking','Prevention science','Scientific writing'],
+  fi:'Proposed a five-step near-miss surveillance cycle (detect, classify, investigate, act, feed back) and adapted CDC surveillance evaluation attributes into practical measures such as reporting time, timeliness and representativeness.'},
 ape1:{badge:'HIV · Community assessment',bc:'#DBEAFE',bt:'#1D4ED8',title:'HIV Community Needs Assessment — Gwinnett County',status:'Completed',sc:'pbadge-active',tl:'May – July 2026',document:'assets/projects/community-needs-assessment.pdf',
   ov:'A community-focused assessment developed through my applied practice work with H.Y.P.E. to Empower and collaboration within the GNR Public Health network. It examines the local HIV context, prevention landscape, community needs, and opportunities to strengthen access and linkage.',
-  me:'Synthesized public county-level surveillance information from AIDSVu and Georgia DPH with demographic context, published research, resource mapping, and observations from community outreach. The portfolio version excludes confidential program testing figures and priority-population counts.',
+  me:'Synthesized public county-level surveillance information from AIDSVu and Georgia DPH with demographic context, published research, resource mapping, and observations from community outreach.',
   sr:['AIDSVu','Georgia DPH HIV Surveillance','U.S. Census Bureau','Peer-reviewed literature'],
   sk:['Community needs assessment','HIV surveillance interpretation','Resource mapping','Health equity analysis','Technical writing'],
   fi:'The assessment identified opportunities to strengthen culturally responsive outreach, stigma reduction, prevention education, referral coordination, and follow-up processes across community settings.'},
 ape2:{badge:'HIV · Evaluation plan',bc:'#EDE9FE',bt:'#5B21B6',title:'Program Evaluation Plan — Community-Based HIV Prevention and Linkage Services',status:'Completed',sc:'pbadge-active',tl:'May – July 2026',document:'assets/projects/program-evaluation-plan.pdf',
-  ov:'A CDC-informed evaluation plan created for a community-based HIV prevention and linkage program. The portfolio version demonstrates the complete evaluation design while protecting confidential program performance information.',
+  ov:'A CDC-informed evaluation plan created for a community-based HIV prevention and linkage program.',
   me:'Applied the CDC evaluation framework to define program context, stakeholders, a logic model, evaluation questions, process and outcome indicators, data sources, and culturally responsive data-collection procedures.',
   sr:['CDC Program Evaluation Framework','Program documents','Peer-reviewed HIV prevention literature'],
   sk:['Program evaluation design','Logic model development','Indicator selection','Culturally responsive evaluation','Technical reporting'],
-  fi:'Produced a practical measurement structure that connects program activities to intended outcomes, clarifies documentation needs, and supports continuous program improvement without disclosing internal testing or participant metrics.'},
+  fi:'Produced a practical measurement structure that connects program activities to intended outcomes, clarifies documentation needs, and supports continuous program improvement.'},
 acs1:{badge:'Cancer control · Process improvement',bc:'#D1FAE5',bt:'#065F46',title:'Impact Story Process Improvement — American Cancer Society',status:'Completed',sc:'pbadge-active',tl:'June – July 2026',
   ov:'A process-improvement case study based on my American Cancer Society implementation-science internship. The work strengthened how patient- and health-system impact stories were collected, categorized, quality checked, retrieved, and prepared for knowledge translation.',
   me:'Reviewed more than 800 records spanning three years, developed standardized metadata and topic tags, refined Microsoft Forms intake fields, documented quality-assurance rules, and translated the workflow into a searchable internal Story Explorer concept.',
   sr:['American Cancer Society program records','Microsoft Forms','Excel','Power BI'],
   sk:['Implementation science','Data quality assurance','Process improvement','Metadata design','Knowledge translation'],
-  fi:'Created a more consistent and searchable impact-story workflow that improved record organization, supported analysis, and made program evidence easier for internal teams to retrieve and communicate. No confidential records or internal screenshots are displayed.'},
+  fi:'Created a more consistent and searchable impact-story workflow that improved record organization, supported analysis, and made program evidence easier for internal teams to retrieve and communicate.'},
 hype1:{badge:'Community health · Implementation toolkit',bc:'#FEF3C7',bt:'#92400E',title:'Community Outreach Implementation Toolkit — H.Y.P.E. to Empower',status:'Completed',sc:'pbadge-active',tl:'May – July 2026',
   ov:'A reusable implementation toolkit created to support community-host partnerships and consistent delivery of outreach activities. It translates program operations into clear, repeatable steps that partners and staff can follow.',
   me:'Organized the workflow into partner outreach, onboarding, event planning, materials preparation, roles and responsibilities, documentation, follow-up, and continuous-improvement sections. Included practical checklists, communication templates, and tracking tools.',
