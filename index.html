@@ -38,7 +38,7 @@
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <p class="kicker hero-kicker">Public health · Surveillance · Evaluation · Health equity</p>
+        <p class="kicker hero-kicker">Public health · Surveillance · Evaluation · Health equity · Occupational health</p>
         <h1>Evidence,<br>translated into<br><em>action.</em></h1>
         <p class="hero-name">Lidya Kassahun, MPH</p>
         <p class="hero-sub">I translate surveillance, performance, and community data into clear insights, practical tools, and recommendations that strengthen public health programs.</p>
@@ -122,6 +122,8 @@
             <span class="skill-tag">Data visualization</span>
             <span class="skill-tag">Policy writing</span>
             <span class="skill-tag">Community health</span>
+            <span class="skill-tag">Occupational health</span>
+            <span class="skill-tag">Injury prevention</span>
           </div>
         </div>
       </div>
@@ -146,6 +148,31 @@
       <div class="roadmap-col">
         <div class="roadmap-col-label">Professional</div>
         <div class="roadmap" id="roadmap-pro">
+
+          <div class="roadmap-item" onclick="toggleRoadmap(this,'pro')">
+            <div class="roadmap-dot" style="background:#ffedd5;border-color:var(--navy)"></div>
+            <div class="roadmap-preview">
+              <div class="roadmap-meta">November 2026 – Present</div>
+              <div class="roadmap-org">Amazon</div>
+              <div class="roadmap-role">Environmental Health &amp; Safety (EHS) Specialist</div>
+            </div>
+            <div class="roadmap-arrow">↓</div>
+            <div class="roadmap-detail" style="background:#ffedd5">
+              <p class="roadmap-summary">Supports injury prevention, hazard surveillance, incident investigation, and safety compliance across a high-volume overnight operation, applying public health prevention principles to workforce health.</p>
+              <ul class="roadmap-list">
+                <li>Lead root cause investigations for workplace incidents and near misses using structured methods (5 Whys, fishbone) and the hierarchy of controls to recommend corrective actions</li>
+                <li>Conduct routine hazard surveillance, including cold stress, walking-surface, ergonomic, equipment, and yard safety inspections, and track findings through to resolution</li>
+                <li>Monitor completion of required safety training each week and report progress and gaps to operations leaders</li>
+                <li>Developed a single-source safety reference consolidating scattered guidance into one resource for site leaders</li>
+                <li>Built digital tracking workflows for inspection and corrective-action deadlines, reducing manual follow-up</li>
+                <li>Coordinate leader training on incident analysis and support rollout of a safety escalation procedure</li>
+              </ul>
+              <div class="roadmap-tags">
+                <span class="rtag">Occupational health</span><span class="rtag">Injury surveillance</span><span class="rtag">Root cause analysis</span><span class="rtag">Hazard assessment</span><span class="rtag">Compliance monitoring</span>
+              </div>
+            </div>
+          </div>
+
 
           <div class="roadmap-item" onclick="toggleRoadmap(this,'pro')">
             <div class="roadmap-dot" style="background:var(--lavender);border-color:var(--navy)"></div>
@@ -187,7 +214,6 @@
               <div class="roadmap-tags">
                 <span class="rtag">Implementation science</span><span class="rtag">Power BI</span><span class="rtag">Data quality</span><span class="rtag">Knowledge translation</span>
               </div>
-              <small class="confidential">Visuals recreated with fictional placeholder content. No confidential records displayed.</small>
             </div>
           </div>
 
@@ -209,7 +235,6 @@
               <div class="roadmap-tags">
                 <span class="rtag">Healthcare operations</span><span class="rtag">Patient engagement</span><span class="rtag">Quality assurance</span><span class="rtag">HIPAA compliance</span>
               </div>
-              <small class="confidential">General responsibilities and transferable skills only. No protected health information displayed.</small>
             </div>
           </div>
 
@@ -330,7 +355,7 @@
     <p class="kicker">03 / Project library</p>
     <h2 class="display">Explore the work<br>behind the resume.</h2>
     <p class="library-note">Filter by capability, then open any project for its context, methods, deliverables, and skills. Available documents can be previewed or downloaded directly.</p>
-    <div class="project-filters" id="projectFilters" aria-label="Filter projects"><button class="project-filter active" type="button" data-filter="all">All work</button><button class="project-filter" type="button" data-filter="assessment">Epidemiology &amp; assessment</button><button class="project-filter" type="button" data-filter="evaluation">Evaluation</button><button class="project-filter" type="button" data-filter="implementation">Implementation</button></div>
+    <div class="project-filters" id="projectFilters" aria-label="Filter projects"><button class="project-filter active" type="button" data-filter="all">All work</button><button class="project-filter" type="button" data-filter="assessment">Epidemiology &amp; assessment</button><button class="project-filter" type="button" data-filter="evaluation">Evaluation</button><button class="project-filter" type="button" data-filter="implementation">Implementation</button><button class="project-filter" type="button" data-filter="safety">Occupational health</button></div>
     <div class="proj-grid" id="projGrid"></div>
   </div>
 </section>
@@ -465,7 +490,6 @@
       </div>
       </div>
       <div class="dashboard-pagination" id="dashboardPagination" aria-label="Choose dashboard"></div>
-      <p class="dashboard-note">Portfolio-safe images. Internal record totals are omitted; the HIV dashboard uses public surveillance data.</p>
     </div>
   </div>
 </section>
@@ -476,7 +500,7 @@
     <p class="kicker">05 / Project Lab</p>
     <div class="lab-intro">
       <h2 class="display">Beyond the standard<br>portfolio.</h2>
-      <p>These concepts represent analytical projects I am actively planning or developing to strengthen my surveillance, data visualization, and health-communication portfolio. All are clearly marked as active or planned concepts.</p>
+      <p>These concepts represent analytical projects I am actively planning or developing to strengthen my surveillance, data visualization, and health-communication portfolio.</p>
     </div>
     <div class="tab-buttons" id="tabButtons"></div>
     <div id="tabPanels"></div>
@@ -504,6 +528,10 @@
       <div class="cap-card">
         <h3>Communication &amp; Coordination</h3>
         <p>Technical and policy writing<br>Health education<br>Plain-language communication<br>Stakeholder engagement<br>Cross-functional collaboration</p>
+      </div>
+      <div class="cap-card">
+        <h3>Occupational Health &amp; Safety</h3>
+        <p>Incident investigation &amp; RCA<br>Hazard surveillance &amp; inspections<br>Hierarchy of controls<br>OSHA compliance<br>Ergonomic risk assessment<br>Safety training &amp; communication</p>
       </div>
     </div>
   </div>
