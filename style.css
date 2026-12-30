@@ -265,7 +265,7 @@ nav{display:flex;align-items:center;justify-content:space-between;min-height:72p
 
 /* ── CAPABILITIES ── */
 .capabilities{background:var(--yellow)}
-.cap-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:8rem}
+.cap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;margin-top:8rem}
 .cap-card h3{color:var(--navy);font-size:1.7rem;line-height:1;margin-bottom:.7rem;font-family:"Instrument Serif";font-weight:400}
 .cap-card p{color:rgba(16,42,72,.72);font-size:.82rem;line-height:1.7}
 
